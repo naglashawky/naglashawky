@@ -121,17 +121,34 @@ Selected to participate in an international summer camp bringing together Egypti
 - Clean Code & Software Engineering.
 - AI Integration with .NET.
 - Scalable and Maintainable Systems.
-📊 GitHub Statistics
+
+---
+
+## 📊 GitHub Statistics
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=naglashawky&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=naglashawky&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages" />
-</p><p align="center">
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=naglashawky&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
-</p>🐍 Contribution Snake
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/naglashawky/naglashawky/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-</p>📫 Let's Connect
+</p>
+
+---
+
+## 📫 Let's Connect
+
 I'm always open to learning, collaborating, contributing to meaningful projects, and exploring new opportunities.
+
 <p align="center">
   <a href="https://github.com/naglashawky">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -139,6 +156,10 @@ I'm always open to learning, collaborating, contributing to meaningful projects,
   <a href="https://www.linkedin.com/in/naglaa-shawky/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-</p><p align="center">
+</p>
+
+---
+
+<p align="center">
   <b>✨ Build. Learn. Solve. Repeat. 🚀</b>
 </p>
