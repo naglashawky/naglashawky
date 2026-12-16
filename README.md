@@ -1,18 +1,19 @@
+
 # Hi, I'm Naglaa Shawky 👋
 
 ### Software Engineer | .NET Backend Developer | Technical Instructor
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Systems;Passionate+about+.NET+Development;Problem+Solving+%26+Software+Engineering;Exploring+AI+Integration](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Building+Scalable+Backend+Systems;Passionate+about+.NET+Development;Problem+Solving+%26+Software+Engineering;Exploring+AI+Integration)" alt="Typing SVG" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Systems;Passionate+about+.NET+Development;Problem+Solving+%26+Software+Engineering;Exploring+AI+Integration" alt="Typing SVG" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/naglashawky](https://github.com/naglashawky)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-naglashawky-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-naglashawky-181717?style=for-the-badge\&logo=github)" alt="GitHub" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Focus-.NET%20Backend-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/Focus-.NET%20Backend-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" alt=".NET Backend" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Open%20to%20Opportunities-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Status-Open%20to%20Opportunities-8A2BE2?style=for-the-badge)" alt="Open to Opportunities" />
-\</p>
+<p align="center">
+  <a href="https://github.com/naglashawky">
+    <img src="https://img.shields.io/badge/GitHub-naglashawky-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-.NET%20Backend-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Backend" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-8A2BE2?style=for-the-badge" alt="Open to Opportunities" />
+</p>
 
 ---
 
@@ -98,15 +99,15 @@ A visual programming platform inspired by block-based programming environments.
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=cs,cpp,js,python](https://skillicons.dev/icons?i=cs,cpp,js,python)" alt="Programming Languages" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,cpp,js,python" alt="Programming Languages" />
+</p>
 
 ### Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=dotnet,cs](https://skillicons.dev/icons?i=dotnet,cs)" alt=".NET and C#" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=dotnet,cs" alt=".NET and C#" />
+</p>
 
 - ASP.NET Core
 - RESTful APIs
@@ -117,9 +118,9 @@ A visual programming platform inspired by block-based programming environments.
 
 ### Database
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" alt="MySQL" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
+</p>
 
 - SQL Server
 - Relational Database Design
@@ -129,15 +130,15 @@ A visual programming platform inspired by block-based programming environments.
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,angular](https://skillicons.dev/icons?i=html,css,js,angular)" alt="Frontend Technologies" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,angular" alt="Frontend Technologies" />
+</p>
 
 ### Tools & Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,visualstudio,vscode](https://skillicons.dev/icons?i=git,github,visualstudio,vscode)" alt="Tools and Technologies" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode" alt="Tools and Technologies" />
+</p>
 
 ### Computer Science
 
@@ -196,20 +197,22 @@ Selected to participate in an international summer camp bringing together Egypti
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=naglashawky&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=naglashawky\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="170" alt="GitHub stats" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=naglashawky&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=naglashawky\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" alt="Top languages" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=naglashawky&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=naglashawky&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=naglashawky&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=naglashawky\&theme=tokyonight\&hide_border=true)" alt="GitHub streak stats" />
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=naglashawky&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
+</p>
 
 ---
 
 ## 🐍 Contribution Snake
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/naglashawky/naglashawky/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/naglashawky/naglashawky/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" /> \</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/naglashawky/naglashawky/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+</p>
 
 ---
 
@@ -217,17 +220,17 @@ Selected to participate in an international summer camp bringing together Egypti
 
 I'm always open to learning, collaborating, contributing to meaningful projects, and exploring new opportunities.
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/naglashawky](https://github.com/naglashawky)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/naglaa-shawky/](https://www.linkedin.com/in/naglaa-shawky/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/naglashawky">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/naglaa-shawky/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<b>✨ Build. Learn. Solve. Repeat. 🚀\</b>
-\</p>
+<p align="center">
+  <b>✨ Build. Learn. Solve. Repeat. 🚀</b>
+</p>
